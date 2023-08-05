@@ -9,7 +9,7 @@ We had the need to use a set of components that are WCAG 2.0 AA compliant and ar
 
 ## Overview
 
-View the [overview page](https://overview.com) for a list of components and composables.
+View the [library overview page](https://github.com/mekatrol/vue-boosted/wiki/Library-Overview) for a list of components and composables.
 
 ## Install
 
