@@ -9,7 +9,14 @@ Accessibility is made easier through the use of well formed HTML and aria tags. 
 Async timer with definable interval and callback function, automatically starts in Vue onMounted event and automatically stops in Vue onUnmounted event.
 
 ```
+<template>
+  <main>
+    {{ tick }}
+  </main>
+</template>
+
 <script setup lang="ts">
+
 import { ref } from 'vue';
 import { useIntervalTimer } from 'vue-boosted';
 
@@ -19,6 +26,7 @@ useIntervalTimer(2000, async () => {
   tick.value++;
 });
 </script>
+
 ```
 
 
