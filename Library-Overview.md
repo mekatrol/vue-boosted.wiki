@@ -6,12 +6,16 @@ Accessibility is made easier through the use of well formed HTML and aria tags. 
 
 ## Composables
 
-Interval timer with definable interval and async callback function, automatically starts in Vue onMounted event and automatically stops in Vue onUnmounted event.
+### Interval timer
+
+An interval timer with definable period and async callback function. The composable function 'useIntervalTimer' automatically starts the timer in the onMounted event and automatically stops the timer in the onUnmounted event.
+
+The timer is a wrapper for window.setInterval and provides a clean interface for tracking of the timer handle and start / stop in component events.
 
 ```
 <template>
   <div>
-    {{ tick }}
+    Current tick value: {{ tick }}
   </div>
 </template>
 
@@ -22,11 +26,13 @@ import { useIntervalTimer } from 'vue-boosted';
 
 const tick = ref(0);
 
-useIntervalTimer(2000, async () => {
+useIntervalTimer(async () => {
   tick.value++;
-});
+  
+  // Return false to stop timer, else true to continue running.
+  return true;
+}, 2000);
 </script>
-
 ```
 
 
