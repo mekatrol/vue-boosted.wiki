@@ -6,7 +6,7 @@ Accessibility is made easier through the use of well formed HTML and aria tags. 
 
 ## Composables
 
-Async timer with definable interval and callback function, automatically starts in Vue onMounted event and automatically stops in Vue onUnmounted event.
+Interval timer with definable interval and async callback function, automatically starts in Vue onMounted event and automatically stops in Vue onUnmounted event.
 
 ```
 <template>
