@@ -10,9 +10,9 @@ Async timer with definable interval and callback function, automatically starts 
 
 ```
 <template>
-  <main>
+  <div>
     {{ tick }}
-  </main>
+  </div>
 </template>
 
 <script setup lang="ts">
