@@ -35,6 +35,11 @@ useIntervalTimer(async () => {
 </script>
 ```
 
+### darkMode
+
+### language
+
+### localSession
 
 ## Components
 
